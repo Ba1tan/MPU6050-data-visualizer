@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MPU6050", "MPU6050.csproj", "{083D2DE9-F799-4268-9208-6E4FBFB72F3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{083D2DE9-F799-4268-9208-6E4FBFB72F3D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{083D2DE9-F799-4268-9208-6E4FBFB72F3D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{083D2DE9-F799-4268-9208-6E4FBFB72F3D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{083D2DE9-F799-4268-9208-6E4FBFB72F3D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C8E8F94E-A968-4AFF-A8E0-0FB2B916C381}
+	EndGlobalSection
+EndGlobal
